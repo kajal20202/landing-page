@@ -1,0 +1,40 @@
+body {
+  font-family: "DM Sans", sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  height: 90vh;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: white;
+}
+
+/* Features */
+.features img {
+  transition: transform 0.3s ease;
+}
+
+.features img:hover {
+  transform: scale(1.1);
+}
+
+/* CTA */
+.cta {
+  background: #333;
+  padding: 60px 0;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: #fff;
+}
+
+/* Buttons */
+.btn {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
